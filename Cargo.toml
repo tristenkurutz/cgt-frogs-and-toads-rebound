@@ -1,0 +1,8 @@
+[package]
+name = "cgt-frogs-and-toads-rebound"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cgt = "0.11"
+cgt_derive = "0.11"
